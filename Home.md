@@ -58,7 +58,7 @@
 
 <table>
   <tr>
-    <td align="center"><img src=""C:\Users\Hansol\Desktop\hojeong_profile.png"" width="100"></td>
+    <td align="center"><img src="C:\Users\Hansol\Desktop\hojeong_profile.png" width="100"></td>
     <td align="center"><img src="프로필_이미지_URL_2" width="100"></td>
     <td align="center"><img src="프로필_이미지_URL_3" width="100"></td>
     <td align="center"><img src="프로필_이미지_URL_4" width="100"></td>
