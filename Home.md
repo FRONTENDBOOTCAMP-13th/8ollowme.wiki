@@ -9,11 +9,11 @@
 
 <h3 align="center">💻 프로젝트 명 💻</h3>
 
-<p align="center">"🌸 <strong>Re:8lace</strong> <b>근데 봄을 곁들인</b> 🌸"</p>
+<p align="center">"🌸 <strong>RE:8LACE</strong> <b>근데 봄을 곁들인</b> 🌸"</p>
 <br/>
 
 <h3 align="center">💻 프로젝트 소개 💻</h3>
-<p align="center">Lion Place UI를 봄 느낌이 나도록 구현합니다.</p>
+<p align="center"><strong>RE:8LACE</strong> UI를 봄 느낌이 나도록 구현합니다.</p>
 <br/>
 
 <h3 align="center">🛠️ 협업 툴 🛠️</h3>
