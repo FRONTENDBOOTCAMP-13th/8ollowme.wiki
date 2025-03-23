@@ -8,7 +8,6 @@
 
 
 <h3 align="center">💻 프로젝트 명 💻</h3>
-
 <p align="center">"🌸 <strong>Re:8lace</strong> <b>근데 봄을 곁들인</b> 🌸"</p>
 <br/>
 
@@ -52,13 +51,13 @@
 
 <hr>
 
-<h3 align="center">💖 팀 구성원 💖</h3>
+<h3 align="center">💖 8ollowme 구성원 💖</h3>
 
 <div align="center">
 
 <table>
   <tr>
-    <td align="center"><img src="https://github.com/user-attachments/assets/560801d7-c95f-4510-98fc-ac7a89b8485a" width="100"></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/152c3ec5-d0ad-4e72-82a3-68bb1b95179d" width="100"></td>
     <td align="center"><img src="https://github.com/user-attachments/assets/367c262f-ba8e-4ac4-897d-d5d4bf16dfd3" width="100"></td>
     <td align="center"><img src="https://github.com/user-attachments/assets/d578666e-9ad4-4885-9828-7f2b0547d827" width="100"></td>
     <td align="center"><img src="https://github.com/user-attachments/assets/3f402b4c-16e7-4f98-b725-5525bd6b8395" width="100"></td>
