@@ -13,7 +13,7 @@
 <br/>
 
 <h3 align="center">💻 프로젝트 소개 💻</h3>
-<p align="center"><strong>RE:8LACE</strong> UI를 봄 느낌이 나도록 구현합니다.</p>
+<p align="center"><strong>RE:8LACE</strong></p>
 <br/>
 
 <h3 align="center">🛠️ 협업 툴 🛠️</h3>
