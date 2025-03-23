@@ -58,10 +58,8 @@
 
 <table>
   <tr>
-    <td align="center"><img src="![hojeong_profile](https://github.com/user-attachments/assets/560801d7-c95f-4510-98fc-ac7a89b8485a)" width="100"></td>
-    <td align="center"><img src="
-![dowool_profile](https://github.com/user-attachments/assets/367c262f-ba8e-4ac4-897d-d5d4bf16dfd3)
-" width="100"></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/560801d7-c95f-4510-98fc-ac7a89b8485a" width="100"></td>
+    <td align="center"><img src="![dowool_profile](https://github.com/user-attachments/assets/367c262f-ba8e-4ac4-897d-d5d4bf16dfd3)" width="100"></td>
     <td align="center"><img src="![woomin-profile](https://github.com/user-attachments/assets/95b95c74-247a-421b-abf2-1a97e98754d8)" width="100"></td>
     <td align="center"><img src="![hansol_profile](https://github.com/user-attachments/assets/3f402b4c-16e7-4f98-b725-5525bd6b8395)" width="100"></td>
   </tr>
