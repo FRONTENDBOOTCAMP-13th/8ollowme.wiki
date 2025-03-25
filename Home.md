@@ -6,7 +6,7 @@
   <img src="https://github.com/user-attachments/assets/dcbacaf9-c2e4-427f-ba3a-47326800bb9c" width="600">
 </p>
 
-<h3 align="center">💻 배포 사이트 💻</h3>
+<h3 align="center">👀 배포 사이트 👀</h3>
 <p align="center"><a href="https://re8lace.netlify.app/">RE: 8LACE</a></p>
 
 <h3 align="center">💻 프로젝트 명 💻</h3>
