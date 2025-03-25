@@ -1,5 +1,5 @@
 <p align="center"> 
-  <strong style="font-size: 2em;">♾️ 8LLOW 8LLOW ME ♾️</strong>
+  <strong style="font-size: 2em;">♾️ 8OLLOW 8OLLOW ME ♾️</strong>
 </p>
 
 <p align="center">
