@@ -7,7 +7,7 @@
 </p>
 
 <h3 align="center">💻 배포 사이트 💻</h3>
-<p>(https://re8lace.netlify.app/) </p>
+<a> (https://re8lace.netlify.app/) </a>
 
 <h3 align="center">💻 프로젝트 명 💻</h3>
 
