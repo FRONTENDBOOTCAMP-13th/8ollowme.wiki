@@ -18,7 +18,7 @@
 - 🔍 **3차 스프린트** : QA 및 버그 수정 _(3/23~3/24)_
 - 🌐 **4차 스프린트** : 서버 최종 배포 _(3/25)_
 
-## 🔖 컨벤션
+## 🔖 컨벤션 규칙
 - 🎉 init: 초기 설정
 - ✨ feat: 기능 추가, 변경
 - 🔥 remove : 파일이나 코드 삭제
@@ -30,3 +30,6 @@
 - 🐎 ci: npm 모듈 설치 등
 - 🔨 chore: 파일 수정, 작업 개선 등
 - Merge 할 경우 이모지 컨벤션: Merge 이슈 이름 이슈번호 ex)✨feat : Merge login-setting-follow component #23
+
+## 🔗 UI 프로젝트 Link
+[RE:8LACE](https://re8lace.netlify.app/)
