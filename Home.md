@@ -6,6 +6,8 @@
   <img src="https://github.com/user-attachments/assets/dcbacaf9-c2e4-427f-ba3a-47326800bb9c" width="600">
 </p>
 
+<h3 align="center">💻 배포 사이트 💻</h3>
+<p>(https://re8lace.netlify.app/) </p>
 
 <h3 align="center">💻 프로젝트 명 💻</h3>
 
@@ -15,7 +17,6 @@
 <h3 align="center">💻 프로젝트 소개 💻</h3>
 <p align = "center">
 
-[배포사이트 바로가기] (https://re8lace.netlify.app/)
 
 > 우리는 모두 자신만의 공간에서 시작합니다.
 > 익숙한 장소, 나만의 이야기, 그리고 기억이 쌓여 있는 공간이죠.
